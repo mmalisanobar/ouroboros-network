@@ -1,0 +1,133 @@
+﻿GID;logFC;FDR;product;contrast;effect;significance;condition
+EZ55_00862;-1,367437756;1,27E-03;PiT family inorganic phosphate transporter;minus_syn;MIT9312;yes;phosphate
+EZ55_00858;-0,999950556;4,14E-03;phosphate transport system permease protein;minus_syn;MIT9312;yes;phosphate
+EZ55_00859;-1,156311549;1,41E-02;phosphate ABC transporter membrane protein 2;minus_syn;MIT9312;no;phosphate
+EZ55_00860;0,611204265;9,77E-02;phosphate ABC transporter ATP-binding protein;minus_syn;MIT9312;no;phosphate
+EZ55_00731;0,494845903;2,36E-01;phosphate ABC transporter substrate-binding;minus_syn;MIT9312;no;phosphate
+EZ55_00861;0,278269206;5,07E-01;PhoU-like phosphate uptake regulator;minus_syn;MIT9312;no;phosphate
+EZ55_01502;-0,175006126;6,00E-01;phosphate starvation-inducible PhoH-like protein;minus_syn;MIT9312;no;phosphate
+EZ55_01355;-0,210289101;7,21E-01;phosphate-selective porin O/P;minus_syn;MIT9312;no;phosphate
+EZ55_00862;0,536465598;1,13E-01;PiT family inorganic phosphate transporter;minus_pro;CC9311;no;phosphate
+EZ55_00858;-0,090081996;7,79E-01;phosphate transport system permease protein;minus_pro;CC9311;no;phosphate
+EZ55_00859;-0,76398958;7,80E-02;phosphate ABC transporter membrane protein 2;minus_pro;CC9311;no;phosphate
+EZ55_00860;0,743581016;3,69E-02;phosphate ABC transporter ATP-binding protein;minus_pro;CC9311;yes;phosphate
+EZ55_00731;0,786349269;4,78E-02;phosphate ABC transporter substrate-binding;minus_pro;CC9311;yes;phosphate
+EZ55_00861;0,575463888;1,40E-01;PhoU-like phosphate uptake regulator;minus_pro;CC9311;no;phosphate
+EZ55_01502;0,669367772;2,82E-02;phosphate starvation-inducible PhoH-like protein;minus_pro;CC9311;yes;phosphate
+EZ55_01355;-2,37398882;9,57E-05;phosphate-selective porin O/P;minus_pro;CC9311;yes;phosphate
+EZ55_00391;-1,822238972;1,10E-01;ammonium transporter;minus_syn;MIT9312;no;nitrogen
+EZ55_00390;-4,66008308;2,09E-02;nitrogen regulatory protein P-II family_1;minus_syn;MIT9312;yes;nitrogen
+EZ55_02700;-1,772612155;5,41E-06;nitrogen regulatory protein P-II family_2;minus_syn;MIT9312;yes;nitrogen
+EZ55_00801;0,377992569;5,67E-01;HPr-like nitrogen-regulatory protein NPr;minus_syn;MIT9312;no;nitrogen
+EZ55_02613;2,553402241802343209;5,42869924213151e-05;formate/nitrite transporter FocA (FNT family);minus_syn;MIT9312;yes;nitrogen
+EZ55_00679;0,640253416374739537;2,21160233871633e-01;assimilatory nitrite reductase (NAD(P)H) large;minus_syn;MIT9312;no;nitrogen
+EZ55_01552;-0,77659274;3,74823571889743e-01;formate/nitrite transporter;minus_syn;MIT9312;no;nitrogen
+EZ55_00681;-0,487688703;5,80401567365502e-01;assimilatory nitrate reductase (NADH) alpha;minus_syn;MIT9312;no;nitrogen
+EZ55_03223;-0,1834431;8,16E-01;Fis family nitrogen metabolism transcriptional;minus_syn;MIT9312;no;nitrogen
+EZ55_00391;-3,457207778;4,13E-03;ammonium transporter;minus_pro;CC9311;yes;nitrogen
+EZ55_00390;-4,467367198;1,86E-02;nitrogen regulatory protein P-II family_1;minus_pro;CC9311;yes;nitrogen
+EZ55_02700;-1,34555608;2,29E-05;nitrogen regulatory protein P-II family_2;minus_pro;CC9311;yes;nitrogen
+EZ55_00801;1,136889376;7,51E-02;HPr-like nitrogen-regulatory protein NPr;minus_pro;CC9311;no;nitrogen
+EZ55_02613;1,41054448845717695;2,32466905274128e-03;formate/nitrite transporter FocA (FNT family);minus_pro;CC9311;yes;nitrogen
+EZ55_00679;0,96263137721184144;5,62657193819073e-02;assimilatory nitrite reductase (NAD(P)H) large;minus_pro;CC9311;yes;nitrogen
+EZ55_01552;-1,945557376;1,42053729702683e-02;formate/nitrite transporter;minus_pro;CC9311;yes;nitrogen
+EZ55_00681;0,93781575151145091;2,46726943584601e-01;assimilatory nitrate reductase (NADH) alpha;minus_pro;CC9311;no;nitrogen
+EZ55_03223;-0,041900468;9,57E-01;Fis family nitrogen metabolism transcriptional;minus_pro;CC9311;no;nitrogen
+EZ55_02459;2,898864527;6,65E-04;catalase;minus_syn;MIT9312;yes;stress
+EZ55_03362;1,29334815;2,42E-02;catalase-peroxidase;minus_syn;MIT9312;yes;stress
+EZ55_00433;2,834678933;3,52E-02;catalase_1;minus_syn;MIT9312;yes;stress
+EZ55_03522;3,323044038;2,00E-02;catalase_2;minus_syn;MIT9312;yes;stress
+EZ55_01223;1,079688956;1,53E-03;Fe-Mn family superoxide dismutase;minus_syn;MIT9312;yes;stress
+EZ55_03092;2,16749332;8,63E-03;Cu-Zn family superoxide dismutase;minus_syn;MIT9312;yes;stress
+EZ55_01737;-2,273758874;6,55E-02;glutathione S-transferase_5;minus_syn;MIT9312;yes;stress
+EZ55_03120;-0,80350045;2,49E-01;S-(hydroxymethyl)glutathione;minus_syn;MIT9312;no;stress
+EZ55_01991;0,172955051;7,76E-01;putative glutathione S-transferase;minus_syn;MIT9312;no;stress
+EZ55_03200;0,296045616;5,02E-01;glutathione S-transferase_3;minus_syn;MIT9312;no;stress
+EZ55_02120;2,021028643;3,49E-04;hydroxyacylglutathione hydrolase;minus_syn;MIT9312;yes;stress
+EZ55_03630;-1,00103797;1,92E-01;NADPH-glutathione reductase;minus_syn;MIT9312;no;stress
+EZ55_03078;0,557842401;2,30E-02;glutathione synthase_4;minus_syn;MIT9312;yes;stress
+EZ55_04108;-0,656942581;9,40E-02;glutathione S-transferase;minus_syn;MIT9312;yes;stress
+EZ55_02268;0,457277691;2,41E-01;glutathione peroxidase;minus_syn;MIT9312;no;stress
+EZ55_00165;1,926233758;3,59E-04;glutathione S-transferase_2;minus_syn;MIT9312;yes;stress
+EZ55_03768;-1,93255453;2,83E-03;glutathione S-transferase_1;minus_syn;MIT9312;yes;stress
+EZ55_01395;-2,951496292;1,25E-04;glutathione synthase/RimK-type ligase-like;minus_syn;MIT9312;yes;stress
+EZ55_03479;0,499233238;9,30E-02;Na+-transporting NADH:ubiquinone oxidoreductase;minus_syn;MIT9312;no;stress
+EZ55_01814;0,810895422076998718;2,06164335375126e-01;peroxiredoxin (alkyl hydroperoxide reductase;minus_syn;MIT9312;no;stress
+EZ55_01815;1,911365036722541655;2,34179150221017e-02;alkyl hydroperoxide reductase subunit F;minus_syn;MIT9312;yes;stress
+EZ55_01230;-0,304045922;3,45328926644048e-01;peroxiredoxin (alkyl hydroperoxide reductase;minus_syn;MIT9312;no;stress
+EZ55_00599;0,055166882806385147;8,96020759021116e-01;RNA polymerase RpoS-like sigma 38 subunit;minus_syn;MIT9312;no;stress
+EZ55_02459;2,334826678;1,67E-03;catalase;minus_pro;CC9311;yes;stress
+EZ55_03362;-1,354770287;1,37E-02;catalase-peroxidase;minus_pro;CC9311;yes;stress
+EZ55_00433;-1,429591984;2,12E-01;catalase_1;minus_pro;CC9311;no;stress
+EZ55_03522;-0,902614389;4,38E-01;catalase_2;minus_pro;CC9311;no;stress
+EZ55_01223;1,23653209;2,57E-04;Fe-Mn family superoxide dismutase;minus_pro;CC9311;yes;stress
+EZ55_03092;1,524092674;3,61E-02;Cu-Zn family superoxide dismutase;minus_pro;CC9311;yes;stress
+EZ55_01737;-2,421869134;3,90E-02;glutathione S-transferase_5;minus_pro;CC9311;yes;stress
+EZ55_03120;-1,634710076;1,75E-02;S-(hydroxymethyl)glutathione;minus_pro;CC9311;yes;stress
+EZ55_01991;0,909312804;8,59E-02;putative glutathione S-transferase;minus_pro;CC9311;yes;stress
+EZ55_03200;0,617197023;1,30E-01;glutathione S-transferase_3;minus_pro;CC9311;no;stress
+EZ55_02120;-0,617965961;1,38E-01;hydroxyacylglutathione hydrolase;minus_pro;CC9311;no;stress
+EZ55_03630;-0,907642296;2,01E-01;NADPH-glutathione reductase;minus_pro;CC9311;no;stress
+EZ55_03078;0,276507206;2,15E-01;glutathione synthase_4;minus_pro;CC9311;no;stress
+EZ55_04108;-0,263363711;4,90E-01;glutathione S-transferase;minus_pro;CC9311;no;stress
+EZ55_02268;0,183128379;6,27E-01;glutathione peroxidase;minus_pro;CC9311;no;stress
+EZ55_00165;0,136552391;7,45E-01;glutathione S-transferase_2;minus_pro;CC9311;no;stress
+EZ55_03768;0,119552678;8,41E-01;glutathione S-transferase_1;minus_pro;CC9311;no;stress
+EZ55_01395;0,116196019;8,44E-01;glutathione synthase/RimK-type ligase-like;minus_pro;CC9311;no;stress
+EZ55_03479;1,045417755;9,44E-04;Na+-transporting NADH:ubiquinone oxidoreductase;minus_pro;CC9311;yes;stress
+EZ55_01814;-3,292921882;8,21163647873695e-05;peroxiredoxin (alkyl hydroperoxide reductase;minus_pro;CC9311;yes;stress
+EZ55_01815;-2,754294105;1,99020306506832e-03;alkyl hydroperoxide reductase subunit F;minus_pro;CC9311;yes;stress
+EZ55_01230;0,35823634242646446;2,29878181135739e-01;peroxiredoxin (alkyl hydroperoxide reductase;minus_pro;CC9311;no;stress
+EZ55_00599;-1,783810335;1,11192311280000e-04;RNA polymerase RpoS-like sigma 38 subunit;minus_pro;CC9311;yes;stress
+EZ55_01688;1,699497364;2,96204120222237e-05;MFS transporter;minus_syn;MIT9312;yes;nutrient
+EZ55_00694;2,623146507;4,76387653499700e-05;vitamin B12 transporter;minus_syn;MIT9312;yes;nutrient
+EZ55_00530;2,326435255;2,74409530408915e-04;amino acid ABC transporter substrate-binding_1;minus_syn;MIT9312;yes;nutrient
+EZ55_03832;2,433496523;8,89993178570539e-04;transporter (NhaC family);minus_syn;MIT9312;yes;nutrient
+EZ55_01986;-1,101609708;2,00560956378256e-02;amino acid ABC transporter substrate-binding_2;minus_syn;MIT9312;yes;nutrient
+EZ55_01610;4,530966104;8,07532856872247e-05;xanthine permease XanP;minus_syn;MIT9312;yes;nutrient
+EZ55_01437;1,661532289;1,05989896241107e-03;putative ABC transport system permease protein_1;minus_syn;MIT9312;yes;nutrient
+EZ55_01684;-2,238357022;1,56313529199588e-03;sugar phosphate permease;minus_syn;MIT9312;yes;nutrient
+EZ55_01472;-2,268470449;1,69421905565290e-03;H+/gluconate symporter-like permease;minus_syn;MIT9312;yes;nutrient
+EZ55_03747;-2,58515523;1,76742237400866e-03;fucose permease_1;minus_syn;MIT9312;yes;nutrient
+EZ55_02797;1,418593237;2,58915776691968e-03;putative ABC transport system permease protein_2;minus_syn;MIT9312;yes;nutrient
+EZ55_03264;2,530333497;5,31281367891968e-03;ABC-2 type transport system permease protein_1;minus_syn;MIT9312;yes;nutrient
+EZ55_01608;1,977354132;1,09772683946941e-02;purine nucleoside permease;minus_syn;MIT9312;yes;nutrient
+EZ55_03690;-1,306453668;2,23726858050401e-02;ABC-2 type transport system permease protein_2;minus_syn;MIT9312;yes;nutrient
+EZ55_00460;1,409532562;2,86247152337051e-02;macrolide transport system ATP-binding/permease;minus_syn;MIT9312;yes;nutrient
+EZ55_02979;1,328114694;3,03636034716528e-02;fucose permease_2;minus_syn;MIT9312;yes;nutrient
+EZ55_01565;1,092307727;2,96708439631475e-02;Na+/H+-dicarboxylate symporter;minus_syn;MIT9312;yes;nutrient
+EZ55_01850;1,017742946;3,79880382105224e-02;ABC-2 type transport system permease protein;minus_syn;MIT9312;yes;nutrient
+EZ55_03498;-2,394877685;1,10115298599614e-03;cation/acetate symporter;minus_syn;MIT9312;yes;nutrient
+EZ55_01217;1,042347707;2,44328285673332e-03;PPP family 3-phenylpropionic acid transporter;minus_syn;MIT9312;yes;nutrient
+EZ55_04346;0,031666853181132389;9,22462040678476e-01;amino acid/polyamine/organocation transporter;minus_syn;MIT9312;no;nutrient
+EZ55_02089;1,050508973060874762;2,77757101011100e-04;transporter (NhaC family);minus_syn;MIT9312;yes;nutrient
+EZ55_02480;1,231302608918807717;1,23956626088349e-02;sodium-dependent dicarboxylate transporter 2/3/5;minus_syn;MIT9312;yes;nutrient
+EZ55_03316;-0,979296547;6,77187147846595e-02;amino acid ABC transporter substrate-binding;minus_syn;MIT9312;yes;nutrient
+EZ55_03317;-0,753117985;1,71338348862320e-01;amino acid/amide ABC transporter;minus_syn;MIT9312;no;nutrient
+EZ55_02015;-0,076808821;9,01635980522589e-01;maltose/moltooligosaccharide transporter;minus_syn;MIT9312;no;nutrient
+EZ55_01688;0,63624151437079934;2,13101012660230e-02;MFS transporter;minus_pro;CC9311;yes;nutrient
+EZ55_00694;0,60063097628284379;1,63028102747584e-01;vitamin B12 transporter;minus_pro;CC9311;no;nutrient
+EZ55_00530;2,09338350386059169;2,91040161719619e-04;amino acid ABC transporter substrate-binding;minus_pro;CC9311;yes;nutrient
+EZ55_03832;0,78540586081539276;1,53980749967318e-01;transporter (NhaC family);minus_pro;CC9311;no;nutrient
+EZ55_01986;0,21596713167565731;6,28544037535684e-01;amino acid ABC transporter substrate-binding_1;minus_pro;CC9311;no;nutrient
+EZ55_01610;1,92704956005208827;6,54433643635772e-03;xanthine permease XanP;minus_pro;CC9311;yes;nutrient
+EZ55_01437;1,59750524958336659;7,29518810164668e-04;putative ABC transport system permease protein;minus_pro;CC9311;yes;nutrient
+EZ55_01684;-2,56676919;2,79476932641092e-04;sugar phosphate permease;minus_pro;CC9311;yes;nutrient
+EZ55_01472;-2,384601288;5,96316017632959e-04;H+/gluconate symporter-like permease;minus_pro;CC9311;yes;nutrient
+EZ55_03747;-4,111072682;2,72885217891502e-05;fucose permease_1;minus_pro;CC9311;yes;nutrient
+EZ55_02797;0,15147108768293083;7,04130398748536e-01;putative ABC transport system permease protein_1;minus_pro;CC9311;no;nutrient
+EZ55_03264;-0,486022459;4,80882972739538e-01;ABC-2 type transport system permease protein_1;minus_pro;CC9311;no;nutrient
+EZ55_01608;-2,245721122;1,49857535514641e-03;purine nucleoside permease;minus_pro;CC9311;yes;nutrient
+EZ55_03690;-1,719934141;2,54634509763971e-03;ABC-2 type transport system permease protein_2;minus_pro;CC9311;yes;nutrient
+EZ55_00460;0,81250661708375815;1,58518627711574e-01;macrolide transport system ATP-binding/permease;minus_pro;CC9311;no;nutrient
+EZ55_02979;0,015585429;9,79287952782970e-01;fucose permease_2;minus_pro;CC9311;no;nutrient
+EZ55_01565;0,25897471502837677;5,75232444141734e-01;Na+/H+-dicarboxylate symporter;minus_pro;CC9311;no;nutrient
+EZ55_01850;0,24654788627375371;5,86431369420742e-01;ABC-2 type transport system permease protein;minus_pro;CC9311;no;nutrient
+EZ55_03498;-2,055452856;1,76242590122270e-03;cation/acetate symporter;minus_pro;CC9311;yes;nutrient
+EZ55_01217;1,607742627;5,72631329414922e-05;PPP family 3-phenylpropionic acid transporter;minus_pro;CC9311;yes;nutrient
+EZ55_04346;1,112376634;2,35461446544646e-04;amino acid/polyamine/organocation transporter;minus_pro;CC9311;yes;nutrient
+EZ55_02089;1,03769674;4,47006645344966e-04;transporter (NhaC family)_1;minus_pro;CC9311;yes;nutrient
+EZ55_02480;1,421772118;6,50980170211911e-03;sodium-dependent dicarboxylate transporter 2/3/5;minus_pro;CC9311;yes;nutrient
+EZ55_03316;-1,435018729;9,87770240270526e-03;amino acid ABC transporter substrate-binding;minus_pro;CC9311;yes;nutrient
+EZ55_03317;-1,339802942;1,78532241932746e-02;amino acid/amide ABC transporter;minus_pro;CC9311;yes;nutrient
+EZ55_02015;-1,028092168;4,09175265687351e-02;maltose/moltooligosaccharide transporter;minus_pro;CC9311;yes;nutrient

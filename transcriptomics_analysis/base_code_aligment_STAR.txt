@@ -1,0 +1,100 @@
+#base code for aligments
+#using Prochlorococcus sequences as an examples
+#The same codes can be used for #Synechococcus and #Alteromonas co-cultured with Prochlorococcus and Synechococcus
+
+module load STAR/2.7.3a-GCC-6.4.0-2.28 #using this version of star
+
+#make index
+STAR --runThreadN 8 --runMode genomeGenerate --genomeDir /data/user/barretof/Aim_2/aligments --genomeFastaFiles /data/user/barretof/Pro
+_analysis/Prochlorococcus_marinus_str_mit_9312_gca_000012645.ASM1264v1.dna.chromosome.Chromosome.fasta --genomeSAindexNbases 9 --sjdbGTFfile /data/user/barretof/Pr
+o_analysis/Prochlorococcus_marinus_str_mit_9312_gca_000012645.ASM1264v1.50.chromosome.Chromosome.gtf --sjdbOverhang 99
+
+#generate aligments
+
+#aligning only ancestral three-way competing cultures
+# define variables
+index=/data/user/barretof/Aim_2/aligments #remember that for Pro index was created in this directory
+
+# get our data files
+FILES=/data/user/barretof/Aim_2/ancestral_Pro/*.fastq.gz
+
+for f in $FILES
+do
+    echo $f
+    base=$(basename $f .fastq.gz)
+    echo $base
+    STAR --runThreadN 16 --genomeDir $index --readFilesIn $f --outSAMtype BAM SortedByCoordinate \
+         --quantMode GeneCounts --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2 --outFilterMismatchNoverLmax 0.1 --readFilesCommand zcat --outFileNamePrefix $base"_"
+done
+
+echo "done!"
+
+############ now align old sequences with STAR #two-way competing cultures #this is different because they are paired reads
+
+index=/data/user/barretof/Aim_2/aligments
+
+FQ_DIR=/data/user/barretof/Aim_2/ancestral_Pro
+
+for base in SS0011_CAGATC_L004_R 
+do
+  echo $base
+
+  # define R1 fastq filename
+  fq1=$FQ_DIR/${base}1_001.fastq.gz
+
+ # define R2 fastq filename
+  fq2=$FQ_DIR/${base}2_001.fastq.gz
+
+ # align with STAR
+
+    STAR --runThreadN 16 --genomeDir $index --readFilesIn $fq1 $fq2 --outSAMtype BAM SortedByCoordinate \
+         --quantMode GeneCounts --outFilterScoreMinOverLread 0.2 --outFilterMatchNminOverLread 0.2 --outFilterMismatchNoverLmax 0.1 --limitBAMsortRAM 176963859 --readFilesCommand zcat --outFileNamePrefix $base"_"
+done
+
+echo "done!"
+
+#alignment is over #now counting genes with featurecounts
+
+module load rc/RStudio/1.0.136 #loading R
+library(Rsubread)
+
+bam.files_competing <- list.files(path = "/data/user/barretof/Aim_2/ancestral_Pro", pattern = "R1_001_Aligned.sortedByCoord.out.bam$", full.names = TRUE)
+
+bam.files_single <- list.files(path = "/data/user/barretof/Aim_2/ancestral_Pro", pattern = "R_Aligned.sortedByCoord.out.bam$", full.names = TRUE)
+
+#how to figure out if it is a stranded or unstranded library:
+
+"For the Illumina Tru-seq stranded protocol we need to use the 4th column.
+The general rule is to compare the total counts over genes in the 3rd and 4th column, and select the column which has much larger total counts.
+If the counts in two columns are not very different, the protocol is unstranded and you need to use the 2nd column.
+
+Yet even an easier method is to look at the N_noFeature line for the 3rd and 4th column and pick the column with the lowest count."
+
+for new data:N_noFeature     18494   505695  23830 - seems to be reverse stranded
+for old data: N_noFeature    428726  6210635 6221234 -seems to be unstranded
+
+Therefore we should count with featureCounts(strandSpecific = 2) in R, or -s 2 in BASH for reverse strandedness.
+
+#So, I will run feature counts for both data, then merge count data
+
+fc <- featureCounts(bam.files_competing, annot.ext = "Prochlorococcus_marinus_str_mit_9312_gca_000012645.ASM1264v1.50.chromosome.Chromosome.gtf", isGTFAnnotationFile = TRUE, strandSpecific = 2, nthreads=5)
+
+fc_2 <- featureCounts(bam.files_single, annot.ext = "Prochlorococcus_marinus_str_mit_9312_gca_000012645.ASM1264v1.50.chromosome.Chromosome.gtf", isGTFAnnotationFile = TRUE, isPairedEnd=TRUE, strandSpecific = 2, nthreads=5)
+
+df1 <-as.data.frame(fc$count)
+df2 <-as.data.frame(fc_2$count)
+
+data_frame_merge<- cbind(fc$count, fc_2$count)
+
+#changing the sample names to the same of targets files
+
+targets <-read_excel("targets_pro.xlsx")
+rownames(targets) <- targets$file
+colnames(data_frame_merge) <- rownames(targets)
+
+#making DGE again
+y <- DGEList(data_frame_merge)
+y$genes <- fc$annotation[, "Length", drop=FALSE]
+
+save(y,targets,file="Pro_ancestral_final.Rdata")
+
