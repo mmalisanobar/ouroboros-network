@@ -1,3 +1,4 @@
+[README.txt](https://github.com/user-attachments/files/36028757/README.txt)
 The data in this repository includes all the information needed to replicate our findings, and is subdivided in three folders:
 growth_data_analysis, transcriptomics_analysis and complementary_experiments. All dataframes are provided as .csv files.
 
